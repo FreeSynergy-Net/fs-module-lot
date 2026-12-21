@@ -1,0 +1,8 @@
+# Open work – fs-module-lot
+
+Open items for this repo. Done = tick the line in the same commit that does the work.
+
+- [ ] 21.12. Leaf for drawn lots, words and settings with floors · Yes, no and open answers; forms and words for the vote page; settings floors checked on store
+- [ ] 21.12. Maximum candidates for a lot draw · Capped at the number of candidates; chance is not offered for ties
+- [ ] 21.12. CH-4: lot record, commands and security · fs-module-lot, kind Lot: record in typed tables, commands pledge, contribute, seal, reveal, run, refuse, verify; sender from the connection; AI seats refused; secrets never in the shared store (security)
+- [ ] 21.12. CH-5: lot leaf, forms and sentences · fs-module-lot: leaf "lot drawn", forms and sentences the person sees, settings keys with floors; source is data of the decision kind, fixed at creation (default beacon, an offline group sets contributions), no fall-back: offline with beacon the lot waits
